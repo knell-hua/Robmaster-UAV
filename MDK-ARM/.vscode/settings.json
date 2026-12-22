@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "task_vision.h": "c",
+        "task_shoot.h": "c",
+        "define.h": "c",
+        "ins_task.h": "c",
+        "quaternionekf.h": "c",
+        "motor.h": "c",
+        "aim_task.h": "c",
+        "aim.h": "c"
+    }
+}

@@ -1,0 +1,68 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.41.0.0
+Copyright (C) 2024 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 ÑîÎÄáª, 1, LIC=MPPLD-837X3-VELHA-1QQN1-98MH3-C4FMJ
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.41.0.0
+Toolchain Path:  D:\Keil_v5\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.22
+Assembler:       Armasm.exe V6.22
+Linker/Locator:  ArmLink.exe V6.22
+Library Manager: ArmAr.exe V6.22
+Hex Converter:   FromElf.exe V6.22
+CPU DLL:         SARMCM3.DLL V5.41.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      Segger\JL2CM3.dll V2.99.45.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+D:\Code\RTOS\UAV- 2025.3.11\MDK-ARM\C_Board_Standard_Robot.uvprojx
+Project File Date:  03/11/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.22', folder: 'D:\Keil_v5\ARM\ARMCLANG\Bin'
+Build target 'C_Board_Standard_Robot'
+../Application/ins_task.c(249): warning: implicit conversion from 'unsigned int' to 'float' changes value from 4294967295 to 4294967296 [-Wimplicit-const-int-float-conversion]
+  249 |     TIM_Set_PWM(&htim10, TIM_CHANNEL_1, float_constrain(float_rounding(TempCtrl.Output), 0, UINT32_MAX));
+      |                                         ~~~~~~~~~~~~~~~                                     ^~~~~~~~~~
+D:\Keil_v5\ARM\ARMCLANG\bin\..\include\stdint.h(126): note: expanded from macro 'UINT32_MAX'
+  126 | #define UINT32_MAX           4294967295u
+      |                              ^~~~~~~~~~~
+1 warning generated.
+compiling ins_task.c...
+linking...
+Program Size: Code=97088 RO-data=3424 RW-data=1148 ZI-data=54524  
+FromELF: creating hex file...
+"C_Board_Standard_Robot\C_Board_Standard_Robot.axf" - 0 Error(s), 1 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.1.0.pack
+                ARM::CMSIS@6.1.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.1.0
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.15.0.pack
+                Keil::STM32F4xx_DFP@2.15.0
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_C_Board_Standard_Robot
+  D:/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include
+  D:/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.1.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Build Time Elapsed:  00:00:05
+</pre>
+</body>
+</html>
